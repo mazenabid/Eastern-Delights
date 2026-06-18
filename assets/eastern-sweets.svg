@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" role="img" aria-labelledby="title">
+  <title id="title">Eastern sweets pastry image</title>
+  <rect width="960" height="640" fill="#05070a"/>
+  <rect x="80" y="86" width="800" height="468" rx="36" fill="#10192b"/>
+  <circle cx="284" cy="320" r="116" fill="#d99a32"/>
+  <circle cx="476" cy="300" r="132" fill="#f1c15b"/>
+  <circle cx="652" cy="344" r="108" fill="#bb7429"/>
+  <path d="M198 316c72-42 158-42 230 0M394 290c78-50 184-48 258 4M552 346c58-32 132-30 188 4" fill="none" stroke="#fff1b4" stroke-width="20" stroke-linecap="round"/>
+  <g fill="#5e351a">
+    <circle cx="256" cy="288" r="12"/>
+    <circle cx="316" cy="352" r="10"/>
+    <circle cx="438" cy="260" r="12"/>
+    <circle cx="524" cy="342" r="11"/>
+    <circle cx="626" cy="312" r="12"/>
+    <circle cx="700" cy="380" r="10"/>
+  </g>
+  <path d="M184 448h592" stroke="#eaf28b" stroke-width="8" stroke-linecap="round" stroke-dasharray="1 24"/>
+</svg>

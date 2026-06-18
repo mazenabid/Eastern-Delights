@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" role="img" aria-labelledby="title">
+  <title id="title">Filo pastry image</title>
+  <rect width="960" height="640" fill="#05070a"/>
+  <rect x="118" y="132" width="724" height="376" rx="28" fill="#10192b"/>
+  <g transform="translate(180 188)">
+    <rect x="0" y="0" width="210" height="210" rx="16" fill="#d99a32"/>
+    <rect x="24" y="24" width="162" height="162" rx="10" fill="#f1c15b"/>
+    <path d="M28 62h154M28 106h154M28 150h154" stroke="#8c561f" stroke-width="12" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(406 188)">
+    <rect x="0" y="0" width="210" height="210" rx="16" fill="#c98734"/>
+    <rect x="26" y="26" width="158" height="158" rx="10" fill="#e8b24c"/>
+    <path d="M56 36l118 118M174 56L56 174" stroke="#fff1b4" stroke-width="14" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(632 188)">
+    <rect x="0" y="0" width="150" height="210" rx="75" fill="#d99a32"/>
+    <path d="M42 44c34 28 34 94 0 122M108 44c-34 28-34 94 0 122" stroke="#fff1b4" stroke-width="13" stroke-linecap="round"/>
+  </g>
+  <path d="M190 466h580" stroke="#eaf28b" stroke-width="8" stroke-linecap="round" stroke-dasharray="1 24"/>
+</svg>

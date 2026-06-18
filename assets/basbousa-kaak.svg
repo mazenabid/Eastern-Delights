@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" role="img" aria-labelledby="title">
+  <title id="title">Basbousa and kaak image</title>
+  <rect width="960" height="640" fill="#05070a"/>
+  <rect x="92" y="108" width="776" height="424" rx="32" fill="#10192b"/>
+  <rect x="180" y="190" width="250" height="250" rx="22" fill="#d99a32"/>
+  <path d="M180 274h250M180 356h250M264 190v250M346 190v250" stroke="#fff1b4" stroke-width="12"/>
+  <circle cx="306" cy="316" r="18" fill="#5e351a"/>
+  <circle cx="608" cy="316" r="126" fill="#e8b24c"/>
+  <circle cx="608" cy="316" r="58" fill="#10192b"/>
+  <path d="M520 230c70-48 150-48 220 0M516 404c74 52 156 52 228 0" fill="none" stroke="#fff1b4" stroke-width="16" stroke-linecap="round"/>
+  <path d="M184 476h592" stroke="#eaf28b" stroke-width="8" stroke-linecap="round" stroke-dasharray="1 24"/>
+</svg>

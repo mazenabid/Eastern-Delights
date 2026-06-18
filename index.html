@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Eastern Delights</title>
+        <link rel="stylesheet" href="index.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Sansation:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <header class="nav-bar">
+            <nav aria-label="Primary">
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="index.html">Menu</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <div class="eastern-delights-background">
+            <h1>Eastern Delights</h1>
+            <p>Experience the authentic desserts of the East.</p>
+        </div>
+
+        <main class="menu-sections">
+            <div class="menu-controls" aria-label="Menu controls">
+                <button class="menu-control-pill" type="button" data-menu-action="expand">Expand all</button>
+                <button class="menu-control-pill" type="button" data-menu-action="shrink">Shrink all</button>
+            </div>
+
+            <section class="menu-section">
+                <h2 class="menu-section-heading">
+                    <button class="menu-section-toggle" type="button" aria-expanded="false" aria-controls="eastern-sweets-menu">
+                        <span class="menu-section-english">🧁 Eastern Sweets</span>
+                        <span class="menu-section-arabic" lang="ar" dir="rtl">حلويات شرقية</span>
+                    </button>
+                </h2>
+                <div class="menu-container" id="eastern-sweets-menu" hidden></div>
+            </section>
+
+            <section class="menu-section">
+                <h2 class="menu-section-heading">
+                    <button class="menu-section-toggle" type="button" aria-expanded="false" aria-controls="goulash-menu">
+                        <span class="menu-section-english">🥮 Goulash (Filo Pastries)</span>
+                        <span class="menu-section-arabic" lang="ar" dir="rtl">جلاش</span>
+                    </button>
+                </h2>
+                <div class="menu-container" id="goulash-menu" hidden></div>
+            </section>
+
+            <section class="menu-section">
+                <h2 class="menu-section-heading">
+                    <button class="menu-section-toggle" type="button" aria-expanded="false" aria-controls="basbousa-kaak-menu">
+                        <span class="menu-section-english">🍰 Basbousa & Ka'ak</span>
+                        <span class="menu-section-arabic" lang="ar" dir="rtl">بسبوسة وكعك</span>
+                    </button>
+                </h2>
+                <div class="menu-container" id="basbousa-kaak-menu" hidden></div>
+            </section>
+
+            <section class="menu-section">
+                <h2 class="menu-section-heading">
+                    <button class="menu-section-toggle" type="button" aria-expanded="false" aria-controls="traditional-baked-goods-menu">
+                        <span class="menu-section-english">🍞 Traditional Baked Goods</span>
+                        <span class="menu-section-arabic" lang="ar" dir="rtl">مخبوزات</span>
+                    </button>
+                </h2>
+                <div class="menu-container" id="traditional-baked-goods-menu" hidden></div>
+            </section>
+
+            <section class="menu-section">
+                <h2 class="menu-section-heading">
+                    <button class="menu-section-toggle" type="button" aria-expanded="false" aria-controls="biscuits-western-sweets-menu">
+                        <span class="menu-section-english">🍪 Biscuits & Western Sweets</span>
+                        <span class="menu-section-arabic" lang="ar" dir="rtl">بسكوت وحلويات غربية</span>
+                    </button>
+                </h2>
+                <div class="menu-container" id="biscuits-western-sweets-menu" hidden></div>
+            </section>
+
+            <section class="menu-section">
+                <h2 class="menu-section-heading">
+                    <button class="menu-section-toggle" type="button" aria-expanded="false" aria-controls="savory-pastries-menu">
+                        <span class="menu-section-english">🥟 Savory Pastries</span>
+                        <span class="menu-section-arabic" lang="ar" dir="rtl">معجنات</span>
+                    </button>
+                </h2>
+                <div class="menu-container" id="savory-pastries-menu" hidden></div>
+            </section>
+        </main>
+
+        <div class="complete-order" id="complete-order">
+            <button type="button" id="complete-order-btn">Complete Order</button>
+        </div>
+
+        <footer class="site-footer">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h2 class="footer-brand-name">Eastern Delights</h2>
+                    <p class="footer-brand-tagline">Authentic desserts of the East, handcrafted and baked fresh every order.</p>
+                </div>
+
+                <nav class="footer-col" aria-label="Visit us">
+                    <h3 class="footer-heading">Address</h3>
+                    <p class="footer-text">Regina, Saskatchewan<br>Canada</p>
+                </nav>
+
+                <nav class="footer-col" aria-label="Opening hours">
+                    <h3 class="footer-heading">Hours</h3>
+                    <p class="footer-text">Sat – Thu · 9:00 – 23:00<br>Friday · 13:00 – 23:00</p>
+                </nav>
+
+                <nav class="footer-col" aria-label="Contact">
+                    <h3 class="footer-heading">Contact</h3>
+                    <p class="footer-text"></p>
+                    <ul class="footer-social">
+                        <li><a class="footer-link" href="https://wa.me/6393826788" target="_blank" rel="noopener">WhatsApp</a></li>
+                    </ul>
+                </nav>
+            </div>
+
+            <div class="footer-base">
+                <p>© 2026 Eastern Delights. All rights reserved.</p>
+                <p>Crafted with care from CAIRO.</p>
+            </div>
+        </footer>
+
+        <dialog class="order-dialog" id="order-dialog" aria-labelledby="order-dialog-title">
+            <form class="order-form" id="order-form" method="dialog">
+                <h2 id="order-dialog-title">Your order</h2>
+                <p class="order-intro">Here's what you've picked. Tell us when you'd like it and we'll confirm on WhatsApp.</p>
+
+                <ul class="order-summary" id="order-summary"></ul>
+                <p class="order-total" id="order-total"></p>
+
+                <label>
+                    When would you like it?
+                    <input type="date" id="order-date" required>
+                </label>
+                <label>
+                    What time?
+                    <input type="time" id="order-time" required>
+                </label>
+                <label>
+                    Notes (optional)
+                    <textarea id="order-notes" rows="3" placeholder="Any extra details…"></textarea>
+                </label>
+
+                <div class="order-actions">
+                    <button type="button" class="order-cancel" id="order-cancel">Cancel</button>
+                    <button type="submit" class="order-send">Send via WhatsApp</button>
+                </div>
+            </form>
+        </dialog>
+
+        <script src="index.js" type="module"></script>
+    </body>
+
+
+</html>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" role="img" aria-labelledby="title">
+  <title id="title">Biscuits and cookies image</title>
+  <rect width="960" height="640" fill="#05070a"/>
+  <rect x="100" y="100" width="760" height="440" rx="34" fill="#10192b"/>
+  <circle cx="316" cy="304" r="110" fill="#d99a32"/>
+  <circle cx="514" cy="334" r="94" fill="#e8b24c"/>
+  <circle cx="662" cy="282" r="86" fill="#bb7429"/>
+  <g fill="#5e351a">
+    <circle cx="276" cy="276" r="12"/>
+    <circle cx="338" cy="332" r="14"/>
+    <circle cx="376" cy="270" r="10"/>
+    <circle cx="492" cy="308" r="11"/>
+    <circle cx="548" cy="364" r="12"/>
+    <circle cx="634" cy="258" r="10"/>
+    <circle cx="688" cy="306" r="11"/>
+  </g>
+  <path d="M238 440h484" stroke="#eaf28b" stroke-width="8" stroke-linecap="round" stroke-dasharray="1 24"/>
+</svg>

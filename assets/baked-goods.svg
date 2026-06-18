@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" role="img" aria-labelledby="title">
+  <title id="title">Traditional baked goods image</title>
+  <rect width="960" height="640" fill="#05070a"/>
+  <rect x="112" y="116" width="736" height="408" rx="34" fill="#10192b"/>
+  <path d="M228 384c0-116 96-210 214-210h76c118 0 214 94 214 210v24H228z" fill="#d99a32"/>
+  <path d="M286 366c34-58 86-90 156-96M418 370c34-64 88-100 162-106M554 368c34-58 82-88 144-92" fill="none" stroke="#fff1b4" stroke-width="18" stroke-linecap="round"/>
+  <rect x="212" y="404" width="536" height="38" rx="19" fill="#8c561f"/>
+  <path d="M184 480h592" stroke="#eaf28b" stroke-width="8" stroke-linecap="round" stroke-dasharray="1 24"/>
+</svg>
