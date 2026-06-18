@@ -1,10 +1,20 @@
 # Eastern Delights
+## Desktop View
+<div align=center>
+<img width="600" height="310" alt="getsitecontrol__convert-video-to-gif__free-2 copy 9" src="https://github.com/user-attachments/assets/4041bc34-bf5e-455b-9f19-07b9e0861bcf" />
+</div>
+
+## Mobile View
+<div align=center>
+<img width="600" height="854" alt="getsitecontrol__convert-video-to-gif__free-2 copy 8" src="https://github.com/user-attachments/assets/bb245a56-4dff-4a2d-bab0-0c2e3e4068f8" />
+</div>
+
 
 The storefront for our family bakery — a menu of Eastern sweets and pastries that customers can browse and order from over WhatsApp.
 
 Built from scratch with vanilla JavaScript and Vite, no front-end framework.
 
-**Live:** _add your Netlify URL here_
+**Live:** _https://eastern-delight.netlify.app/_
 
 ## Features
 
